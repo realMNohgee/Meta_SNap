@@ -1,4 +1,5 @@
 # Meta_Snap
+![CI](https://github.com/realMNohgee/Meta_Snap/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg) ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **Image metadata inspector.** Extract EXIF, resolution, color info, and find duplicates — without opening an image viewer. Zero dependencies.
 
