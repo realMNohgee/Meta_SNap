@@ -9,6 +9,6 @@ jobs:
         with:
           python-version: '3.9'
       - name: Compile check
-        run: python3 -m py_compile Meta_Snap.py
+        run: python3 -m py_compile meta_snap.py
       - name: Smoke test (--help)
-        run: python3 Meta_Snap.py --help
+        run: python3 meta_snap.py --help
